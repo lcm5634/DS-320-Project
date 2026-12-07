@@ -116,3 +116,7 @@ Output: The integrated model had the lowest test RMSE (3.5593), followed by the 
 
 Through integration, we were able to extract some possible insights. Based on our results, there ended up being a weak positive coorelation between news sentiment and stock price changes. We also currently are not confident in how well you can predict the closing price of a stock for the next trading day based on historical stock data due to limitations. One limitation of our project was that the amount of news coverage was different for each company. Amazon and Apple had more headlines available than Microsoft, which can affect how accurately sentiment represents each company's activity. We also used VADER to measure sentiment, but it may not always understand the context or meaning of financial news headlines. Another limitation was that earnings information was carried forward to later trading days in the dataset, so it doesn't represent a new earnings announcent every day. Finally, our project only focused on three companies, so the results may not apply to the stock market as a whole. Also, stock prices are influenced by many unpredictable factors.
 
+## Incomplete Components
+
+Slideshow presentation
+
