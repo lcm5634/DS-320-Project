@@ -3,9 +3,9 @@
 
 ## Project Overview
 
-Problem Statement:
+Problem Statement: Stock prices are often influenced by many different factors, including historical price trends, a company’s financial performance, and financial news. Information regarding this is often spread across multiple sources, making it challenging to look at all the data together and understand how these factors are correlated and contribute to trends in stock prices. 
 
-Purpose:
+Purpose: to integrate multiple data sources to better understand stock market trends, support informed financial decisions, and make more accurate stock price predictions.
 
 Objectives:
 
