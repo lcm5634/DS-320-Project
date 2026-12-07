@@ -100,25 +100,19 @@ Task 1:
 
 Objective: Determine if positive or negative financial news sentiment is associated with changes in stock prices on the following trading day
 
-Method: [What analysis, query, or model was used?]
+Method: Correlation coefficient between the daily sentiment scores 
 
-Output: [Summarize the findings.]
+Output: The overall correlation coefficient of 0.0543 indicates a very weak positive relationship. Amazon had the highest correlation, followed by Microsoft and Apple. However, all three correlations were close to zero, suggesting that financial news sentiment alone may not be a reliable predictor of next-day stock returns.
 
 Task 2:
 
-Objective: Predict the closing price of a stock for the next trading day
+Objective: Predict the closing price of a stock for the next trading day based on historical stock data
 
-Method: [What analysis, query, or model was used?]
+Method: RMSE on unseen test data to determine if data integration improves prediction accuracy
 
-Output: [Summarize the findings.]
+Output: The integrated model had the lowest test RMSE (3.5593), followed by the price-only model (3.5612) and the current-close baseline (3.6151). Both regression models beat the baseline. Adding earnings and news features lowered RMSE by only 0.0018, so the improvement from integrating those sources was negligible on this test set.
 
 ## Evaluation
 
-Evidence of additional insights made possible through integration:
-
-Accuracy, usefulness, or other evaluation metrics:
-
-Interpretation of the results:
-
-Limitations of the integration process:
+Through integration, we were able to extract some possible insights. Based on our results, there ended up being a weak positive coorelation between news sentiment and stock price changes. We also currently are not confident in how well you can predict the closing price of a stock for the next trading day based on historical stock data due to limitations. One limitation of our project was that the amount of news coverage was different for each company. Amazon and Apple had more headlines available than Microsoft, which can affect how accurately sentiment represents each company's activity. We also used VADER to measure sentiment, but it may not always understand the context or meaning of financial news headlines. Another limitation was that earnings information was carried forward to later trading days in the dataset, so it doesn't represent a new earnings announcent every day. Finally, our project only focused on three companies, so the results may not apply to the stock market as a whole.
 
