@@ -3,17 +3,45 @@
 
 ## Project Overview
 
+Team Members: Tessa Cope, Laiya Marrow, Navya Gopal, Riya Dsouza, Ayushi Bisaria, Pranathi Kovvuru, Amadis Talarico
+
 Problem Statement: Stock prices are often influenced by many different factors, including historical price trends, a company’s financial performance, and financial news. Information regarding this is often spread across multiple sources, making it challenging to look at all the data together and understand how these factors are correlated and contribute to trends in stock prices. 
 
 Purpose: to integrate multiple data sources to better understand stock market trends, support informed financial decisions, and make more accurate stock price predictions.
 
 Objectives:
 
+- Collect and examine data from multiple sources
+
+- Develop a shared schema or representation to connect the datasets
+
+- Implement cross-source matching and alignment
+
+- Integrate the datasets into a unified structure
+
+- Perform at least two distinct analytical tasks using the integrated data
+
+- Evaluate the usefulness and effectiveness of data integration
+
 ## Data Sources
 
-Dataset 1:
+Yahoo Finance:
 
-Dataset 2:
+Source - Website
+URL - 
+Desrciption - 
+
+Kaggle Dataset 1:
+
+Source - 
+URL - 
+Desrciption - 
+
+Kaggle Dataset 2:
+
+Source - 
+URL - 
+Desrciption - 
 
 ## Schema Design
 
