@@ -76,7 +76,7 @@ reported_eps: Reported earnings per share.
 eps_surprise_pct: Percentage earnings surprise.
 
 
-## Data Integraation
+## Data Integration
 
 We used Python and the pandas and NumPy libraries to align and integrate the three datasets
 
